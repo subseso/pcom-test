@@ -1,0 +1,16 @@
+@import url(./xl.css) screen and (min-width: 1200px) and (max-width: 1500px);
+@import url(./sm.css) screen and (min-width: 576px) and (max-width: 1200px);
+@import url(./xs.css) screen and (max-width: 576px);
+
+@font-face {
+  font-family: peyda;
+  src: url(../Peyda-Medium.ttf);
+  src: url(../Peyda-Medium.eot);
+  src: url(../Peyda-Medium.woff);
+  src: url(../Peyda-Medium.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}

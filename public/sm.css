@@ -1,0 +1,131 @@
+.wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #3041c3;
+  font-family: peyda;
+  color: white;
+}
+.wrapper .head {
+  width: 576px;
+  height: 50%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background-color: red;  */
+}
+.wrapper .head img {
+  width: 90%;
+  height: 45%;
+  margin-right: 30px;
+  cursor: pointer;
+}
+.head .texts {
+  width: 80%;
+  height: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: red; */
+  overflow: hidden;
+}
+.head .texts h1 {
+  user-select: none;
+  word-spacing: 5px;
+  position: absolute;
+}
+.texts p {
+  width: 63%;
+  height: 63%;
+  position: absolute;
+  display: none;
+  font-size: 25px;
+  user-select: none;
+}
+
+.active {
+  /* background-color: black; */
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  animation-name: active1;
+  animation-duration: 450ms;
+  animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
+}
+.active i {
+  position: absolute;
+  left: 0;
+}
+
+.active span {
+  margin-left: 10px;
+}
+
+@keyframes active1 {
+  from {
+    top: -50%;
+  }
+  to {
+    top: 18%;
+  }
+}
+.remove {
+  animation: active2;
+  animation-duration: 450ms;
+  animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
+  bottom: -100%;
+}
+
+.remove i {
+  display: none;
+}
+
+@keyframes active2 {
+  from {
+    bottom: 18%;
+  }
+  to {
+    bottom: -50%;
+    opacity: 0;
+  }
+}
+
+.social-media {
+  width: 23%;
+  height: 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-right: 15px;
+  /* background-color: black; */
+}
+.social-media i {
+  font-size: 30px;
+  cursor: pointer;
+}
+.social-media i:hover {
+  color: gray;
+  transition: 300ms ease-in-out;
+}
+#mail-0 {
+  flex-direction: column;
+}
+#site-0 {
+  flex-direction: column;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  transition: 300ms ease-in-out;
+  color: bisque;
+}
