@@ -40,7 +40,66 @@
   user-select: none;
   word-spacing: 5px;
   position: absolute;
+  display: flex;
+  direction: rtl;
 }
+
+.nums {
+  width: 100px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-top: 10px;
+  margin-right: 10px;
+}
+
+#n1 {
+  position: absolute;
+  right: 0;
+  font-size: 15px;
+  animation-name: bounce;
+  animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
+  animation-duration: 2s;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+}
+#n2 {
+  position: absolute;
+  right: 0;
+  font-size: 15px;
+  animation-name: bounce;
+  margin-right: 20px;
+  animation-duration: 2s;
+  animation-delay: 0.4s;
+  animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
+  animation-iteration-count: infinite;
+}
+#n3 {
+  position: absolute;
+  right: 0;
+  font-size: 15px;
+  animation-name: bounce;
+  margin-right: 40px;
+  animation-duration: 2s;
+  animation-delay: 0.8s;
+  animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
+  animation-iteration-count: infinite;
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
 .texts p {
   width: 63%;
   height: 63%;
@@ -64,6 +123,10 @@
   position: absolute;
   left: 0;
 }
+.active .nums i {
+  position: absolute;
+  right: 0 !important;
+}
 
 .active span {
   margin-left: 10px;
@@ -82,6 +145,15 @@
   animation-duration: 450ms;
   animation-timing-function: cubic-bezier(0.66, 0, 0.34, 1);
   bottom: -100%;
+}
+
+.remove .nums {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  position: relative;
+  padding-top: 20px;
+  margin-right: 10px;
 }
 
 .remove i {
